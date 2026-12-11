@@ -1,0 +1,16 @@
+# El repositorio publica un solo proyecto: Dron_Agro_STL.
+# Lo demas vive en esta carpeta pero no se sube.
+
+# Modelos de terceros descargados (frame Kayou Mini) y trabajo derivado de ellos
+/imprimibles dron kayou/
+/kayou-mini-frame20260901-1-pezysu/
+/video dron kayou/
+
+# Proyectos aparte que comparten carpeta
+/vineyard_drone_sim/
+
+# Copias de seguridad intermedias del informe
+*.html.bak
+
+# Herramientas
+.impeccable/
